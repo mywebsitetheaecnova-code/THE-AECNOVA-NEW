@@ -1,0 +1,27 @@
+/* Simple line-icon set — technical/drafting style, single stroke, no fills. */
+window.AECNOVA_ICONS = {
+  cube: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 4 L35 12 V28 L20 36 L5 28 V12 Z"/><path d="M20 4 V20 M20 20 L35 12 M20 20 L5 12 M20 20 V36"/></svg>',
+  "pencil-ruler": '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 34 L26 14 L32 20 L12 40"/><path d="M22 18 L28 24"/><path d="M26 6 L36 16 L32 20 L22 10 Z"/><path d="M6 34 L4 38 L8 36 Z"/></svg>',
+  swap: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 14 H30 M30 14 L24 8 M30 14 L24 20"/><path d="M32 26 H10 M10 26 L16 20 M10 26 L16 32"/></svg>',
+  layers: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 5 L36 14 L20 23 L4 14 Z"/><path d="M4 21 L20 30 L36 21"/><path d="M4 28 L20 37 L36 28"/></svg>',
+  document: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 4 H24 L32 12 V36 H10 Z"/><path d="M24 4 V12 H32"/><path d="M15 20 H27 M15 25 H27 M15 30 H22"/></svg>',
+  pipe: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12 H20 A8 8 0 0 1 28 20 V32"/><circle cx="28" cy="34" r="2.4"/><path d="M4 8 V16 M20 8 V16" /><path d="M24 32 H32"/></svg>',
+  calculator: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="4" width="24" height="32" rx="2"/><path d="M12 10 H28"/><path d="M12 18 H15 M18 18 H21 M24 18 H27 M12 24 H15 M18 24 H21 M24 24 H27 M12 30 H15 M18 30 H21 M24 30 H27"/></svg>',
+  "check-shield": '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 4 L34 10 V20 C34 29 28 34 20 37 C12 34 6 29 6 20 V10 Z"/><path d="M13 20 L18 25 L27 15"/></svg>',
+  target: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="8"/><circle cx="20" cy="20" r="1.6" fill="currentColor" stroke="none"/><path d="M20 2 V8 M20 32 V38 M2 20 H8 M32 20 H38"/></svg>',
+  toolkit: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="15" width="30" height="18" rx="2"/><path d="M14 15 V10 A4 4 0 0 1 18 6 H22 A4 4 0 0 1 26 10 V15"/><path d="M5 23 H35"/></svg>',
+  route: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="3.2"/><circle cx="32" cy="32" r="3.2"/><path d="M10.8 9.8 C18 16 20 18 22 20 C26 24 28 27 29.5 29.5" stroke-dasharray="3 3"/></svg>',
+  scale: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 5 V35 M9 12 H31 M9 12 L4 22 H14 Z M31 12 L26 22 H36 Z"/><path d="M14 35 H26"/></svg>',
+  compass: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="16"/><path d="M26 14 L22 22 L14 26 L18 18 Z"/></svg>',
+  globe: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="20" cy="20" r="16"/><path d="M4 20 H36 M20 4 C26 10 26 30 20 36 C14 30 14 10 20 4 Z"/></svg>',
+  whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.6.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5-.1-.1-.6-1.5-.9-2-.2-.5-.5-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>',
+  mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7 L12 13 L21 7"/></svg>',
+  phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3 H9 L11 8 L8.5 9.5 A12 12 0 0 0 14.5 15.5 L16 13 L21 15 V18 A2 2 0 0 1 19 20 C10 20 4 14 4 5 A2 2 0 0 1 6 3 Z"/></svg>',
+  linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.86-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5 V19 M5 12 H19"/></svg>',
+  minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12 H19"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12 H20 M14 6 L20 12 L14 18"/></svg>',
+  menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6 H21 M3 12 H21 M3 18 H21"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5 L19 19 M19 5 L5 19"/></svg>',
+  upload: '<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 26 V8 M13 15 L20 8 L27 15"/><path d="M6 30 V33 A2 2 0 0 0 8 35 H32 A2 2 0 0 0 34 33 V30"/></svg>'
+};

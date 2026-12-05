@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEPF BIM & CAD Delivery Process | THE AECNOVA</title>
+<meta property="og:title" content="MEPF BIM & CAD Delivery Process | THE AECNOVA">
+<meta property="og:description" content="A structured project workflow for MEPF BIM modeling, CAD drafting, coordination reviews, quality checks and construction documentation.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://theaecnova.com/process.html">
+<meta property="og:url" content="https://theaecnova.com/process.html">
+<meta property="og:site_name" content="THE AECNOVA">
+<meta property="og:image" content="https://theaecnova.comog-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theaecnova.comog-image.png">
+<meta name="description" content="A structured project workflow for MEPF BIM modeling, CAD drafting, coordination reviews, quality checks and construction documentation.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body data-page="process.html">
+
+<div id="site-nav"></div>
+
+<section class="page-hero grid-bg">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Process</div>
+    <div class="eyebrow">Our Approach</div>
+    <h1>Our Approach</h1>
+    <p>A structured, five-step workflow used to develop MEPF BIM models, CAD drawings and construction documentation.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="process-list" id="processList"></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Quality Focus</div>
+      <h2>Focused on Accuracy, Coordination &amp; Consistency</h2>
+      <p>Every stage of our workflow is oriented toward accurate, coordinated and construction-ready deliverables.</p>
+    </div>
+    <div class="checklist" id="qualityList"></div>
+  </div>
+</section>
+
+<section class="section section-navy grid-bg-dark" style="padding:56px 0;">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;">
+    <div>
+      <h2 style="font-size:clamp(24px,3vw,32px);">Ready to start a project?</h2>
+      <p style="color:#B7C6D6;margin-top:10px;">Share your requirements and we'll walk you through the process.</p>
+    </div>
+    <a href="contact.html" class="btn btn-accent">Request a Quote</a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<div id="wa-float"></div>
+
+<script src="config.js"></script>
+<script src="icons.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const I = window.AECNOVA_ICONS;
+    const quality = ['Model accuracy','Drawing consistency','Coordination','Documentation quality','Standards alignment','Constructability awareness','QA/QC','Organized deliverables'];
+    document.getElementById('qualityList').innerHTML = quality.map(q => `<div class="check-item">${I['check-shield']}<span>${q}</span></div>`).join('');
+  });
+</script>
+<script src="main.js"></script>
+</body>
+</html>

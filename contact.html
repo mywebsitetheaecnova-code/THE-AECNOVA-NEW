@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact THE AECNOVA | Request an MEPF BIM or CAD Quote</title>
+<meta property="og:title" content="Contact THE AECNOVA | Request an MEPF BIM or CAD Quote">
+<meta property="og:description" content="Contact THE AECNOVA to discuss MEPF BIM modeling, CAD drafting, BIM coordination, shop drawings and construction documentation support.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://theaecnova.com/contact.html">
+<meta property="og:url" content="https://theaecnova.com/contact.html">
+<meta property="og:site_name" content="THE AECNOVA">
+<meta property="og:image" content="https://theaecnova.comog-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theaecnova.comog-image.png">
+<meta name="description" content="Contact THE AECNOVA to discuss MEPF BIM modeling, CAD drafting, BIM coordination, shop drawings and construction documentation support.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body data-page="contact.html">
+
+<div id="site-nav"></div>
+
+<section class="page-hero grid-bg">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <div class="eyebrow">Get In Touch</div>
+    <h1>Let's Discuss Your MEPF Requirements</h1>
+    <p>Have an upcoming project or need additional MEPF BIM/CAD support? Share your requirements with us.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <form id="inquiryForm" name="aecnova-project-inquiry" method="POST" action="thank-you.html" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data">
+        <input type="hidden" name="form-name" value="aecnova-project-inquiry">
+        <p class="visually-hidden"><label>Leave this field empty <input name="bot-field"></label></p>
+        <div class="form-row">
+          <div class="field"><label for="fullName">Name *</label><input id="fullName" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="companyName">Company</label><input id="companyName" name="company" type="text" autocomplete="organization"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="businessEmail">Email *</label><input id="businessEmail" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="country">Country</label><input id="country" name="country" type="text" autocomplete="country-name"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="projectType">Project Type</label><input id="projectType" name="project-type" type="text" placeholder="e.g. Commercial, Data Centre, Healthcare"></div>
+          <div class="field"><label for="requiredService">Required Services</label>
+            <select id="requiredService" name="required-services" required>
+              <option value="">Select a service</option>
+              <option>MEPF BIM Modeling</option>
+              <option>MEPF CAD Services</option>
+              <option>BIM Coordination &amp; VDC</option>
+              <option>Construction Documentation</option>
+              <option>Engineering Support</option>
+              <option>AI-Powered Drawing Analysis &amp; Error Detection</option>
+              <option>Scan to BIM</option>
+              <option>Parametric Revit Family Creation</option>
+              <option>Multiple Services / Not Sure</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="scope">Project Description *</label><textarea id="scope" name="project-description" placeholder="Tell us about the project, disciplines, current stage and support required." required></textarea></div>
+        <div class="field"><label for="fileUpload">Attach Drawings or Reference Files (optional)</label>
+          <div class="file-drop">
+            <div id="uploadIconWrap" aria-hidden="true"></div>
+            <span>Upload drawings, models or project references</span>
+            <input id="fileUpload" name="project-files" type="file" style="margin-top:12px;" multiple>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-accent btn-block">Submit Project Inquiry</button>
+        <p class="form-note">Submitting this form allows THE AECNOVA to use the details provided to respond to your project inquiry. Please do not upload confidential information unless you are authorized to share it.</p>
+      </form>
+      <p style="font-size:12px;color:var(--muted);font-family:var(--f-mono);margin-top:14px;">Form submissions are handled by Netlify Forms after the site is deployed to Netlify with form detection enabled.</p>
+    </div>
+
+    <div>
+      <div class="contact-card">
+        <h3 style="color:#fff;margin-bottom:6px;">Direct Contact</h3>
+        <p style="color:#B7C6D6;font-size:14px;margin-bottom:6px;">WhatsApp is our primary channel for project inquiries.</p>
+        <div class="contact-line"><span id="waIcon"></span><a href="#" data-wa-link target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+        <div class="contact-line"><span id="mailIcon"></span><a href="#" data-email></a></div>
+        <div class="contact-line"><span id="phoneIcon"></span><span data-phone-display></span></div>
+        <a href="#" data-wa-link target="_blank" rel="noopener" class="btn btn-accent btn-block" style="margin-top:20px;">Request a Quote on WhatsApp</a>
+      </div>
+      <div class="card tick-frame" style="margin-top:24px;">
+        <h3 style="font-size:16px;">Serving</h3>
+        <p style="color:var(--muted);font-size:14px;margin-top:8px;">We provide remote MEPF CAD, BIM, documentation and coordination services to clients across the United States, GCC, Canada, UK, Australia and other international AEC markets. Please contact us directly for location-specific requirements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<div id="wa-float"></div>
+
+<script src="config.js"></script>
+<script src="icons.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const I = window.AECNOVA_ICONS;
+    document.getElementById('uploadIconWrap').innerHTML = I.upload;
+    document.getElementById('waIcon').innerHTML = I.whatsapp;
+    document.getElementById('mailIcon').innerHTML = I.mail;
+    document.getElementById('phoneIcon').innerHTML = I.phone;
+    
+  });
+</script>
+<script src="main.js"></script>
+</body>
+</html>
