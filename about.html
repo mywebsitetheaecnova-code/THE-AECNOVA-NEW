@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About THE AECNOVA | MEPF CAD, BIM & Engineering Support</title>
+<meta property="og:title" content="About THE AECNOVA | MEPF CAD, BIM & Engineering Support">
+<meta property="og:description" content="Meet THE AECNOVA, an MEPF CAD and BIM services provider supporting contractors, consultants and AEC teams with modeling, coordination and construction documentation.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://theaecnova.com/about.html">
+<meta property="og:url" content="https://theaecnova.com/about.html">
+<meta property="og:site_name" content="THE AECNOVA">
+<meta property="og:image" content="https://theaecnova.comog-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://theaecnova.comog-image.png">
+<meta name="description" content="Meet THE AECNOVA, an MEPF CAD and BIM services provider supporting contractors, consultants and AEC teams with modeling, coordination and construction documentation.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body data-page="about.html">
+
+<div id="site-nav"></div>
+
+<section class="page-hero grid-bg">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / About</div>
+    <div class="eyebrow">About Us</div>
+    <h1>About THE AECNOVA</h1>
+    <p>THE AECNOVA is an MEPF-focused BIM and CAD services provider supporting contractors, engineering firms, consultants and AEC teams with professional modeling, drafting, coordination and construction documentation.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2" style="gap:56px;align-items:start;">
+      <div class="prose">
+        <h2>Our Approach</h2>
+        <p>Our approach combines practical MEPF knowledge with structured BIM and CAD workflows to help project teams develop accurate, coordinated and well-organized deliverables.</p>
+        <p>We work as an extension of your production team — supporting individual deliverables, full project packages, or ongoing BIM requirements across the lifecycle of a project, from early model development through construction-ready documentation.</p>
+        <h2>Who We Support</h2>
+        <ul>
+          <li>General Contractors</li>
+          <li>MEPF Contractors</li>
+          <li>Engineering Consultants</li>
+          <li>Architecture &amp; Engineering Firms</li>
+          <li>BIM/VDC Companies</li>
+          <li>Construction Companies &amp; Developers</li>
+          <li>Design Consultants and other AEC organizations requiring MEPF BIM/CAD support</li>
+        </ul>
+      </div>
+      <div>
+        <div class="founder-card">
+          <div>
+            <h3>Experienced MEPF &amp; BIM Professionals</h3>
+            <div class="role">A collaborative engineering production team</div>
+            <p style="margin-top:10px;font-size:14px;color:var(--muted);">Technical capability across MEPF modeling, CAD production, coordination, quality review and construction documentation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Global Reach</div>
+      <h2>Supporting AEC Teams Across Key Markets</h2>
+      <p>Remote project delivery for contractors, engineering firms and AEC teams in the United States, UAE, Saudi Arabia, Qatar, other GCC markets, the United Kingdom, Canada, Australia and beyond.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon"><span id="globeIcon"></span></div>
+      <h3>Markets We Serve</h3>
+      <div class="tag-row" id="regionTags"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Quality Focus</div>
+      <h2>Focused on Accuracy, Coordination &amp; Consistency</h2>
+    </div>
+    <div class="checklist" id="qualityList"></div>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+<div id="wa-float"></div>
+
+<script src="config.js"></script>
+<script src="icons.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const c = window.AECNOVA_CONFIG, I = window.AECNOVA_ICONS;
+    document.getElementById('globeIcon').innerHTML = I.globe;
+            document.getElementById('regionTags').innerHTML = c.markets.regions.map(m=>`<span class="tag">${m}</span>`).join('');
+
+    const quality = ['Model accuracy','Drawing consistency','Coordination','Documentation quality','Standards alignment','Constructability awareness','QA/QC','Organized deliverables'];
+    document.getElementById('qualityList').innerHTML = quality.map(q => `<div class="check-item">${I['check-shield']}<span>${q}</span></div>`).join('');
+  });
+</script>
+<script src="main.js"></script>
+</body>
+</html>
